@@ -1,4 +1,4 @@
-# Data Cleaning, Preprocessing & Exploratory Data Analysis (EDA)
+# Data Cleaning, Preprocessing & Exploratory Data Analysis (EDA).
 
 A comprehensive collection of Jupyter Notebooks, study notes, and datasets covering the end-to-end data preparation pipeline—from initial exploratory data analysis (EDA) to feature engineering and selection.
 
